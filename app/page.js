@@ -15,6 +15,10 @@ export default function Home() {
         />
         <div className={styles.intro}>
           <h1>To get started, edit the page.js file.</h1>
+           <ul>
+            <li>Save and see your changes instantly.</li>
+            <li>こんにちは</li>
+          </ul>
           <p>
             Looking for a starting point or more instructions? Head over to{" "}
             <a
